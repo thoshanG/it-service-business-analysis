@@ -1,0 +1,73 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="ewxYfxNxQCpCKA-ZQA7a">
+    <mxGraphModel dx="1831" dy="2702" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="HSvdqdslnp0OILPzw_jI-9" edge="1" parent="1" source="HSvdqdslnp0OILPzw_jI-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="HSvdqdslnp0OILPzw_jI-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HSvdqdslnp0OILPzw_jI-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Customer Submits Ticket" vertex="1">
+          <mxGeometry height="60" width="120" x="-850" y="-2180" as="geometry" />
+        </mxCell>
+        <mxCell id="HSvdqdslnp0OILPzw_jI-15" edge="1" parent="1" source="HSvdqdslnp0OILPzw_jI-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;fillColor=#e51400;strokeColor=#B20000;" target="HSvdqdslnp0OILPzw_jI-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-600" y="-2120" />
+              <mxPoint x="-600" y="-2120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HSvdqdslnp0OILPzw_jI-19" connectable="0" parent="HSvdqdslnp0OILPzw_jI-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Delay risk: queue wait" vertex="1">
+          <mxGeometry relative="1" x="-0.68" y="-3" as="geometry">
+            <mxPoint x="-2" y="17" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HSvdqdslnp0OILPzw_jI-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Ticket Enters Queue" vertex="1">
+          <mxGeometry height="60" width="120" x="-720" y="-2180" as="geometry" />
+        </mxCell>
+        <mxCell id="HSvdqdslnp0OILPzw_jI-11" edge="1" parent="1" source="HSvdqdslnp0OILPzw_jI-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="HSvdqdslnp0OILPzw_jI-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HSvdqdslnp0OILPzw_jI-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Triage &amp;amp; Prioritization" vertex="1">
+          <mxGeometry height="60" width="120" x="-590" y="-2180" as="geometry" />
+        </mxCell>
+        <mxCell id="HSvdqdslnp0OILPzw_jI-12" edge="1" parent="1" source="HSvdqdslnp0OILPzw_jI-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="HSvdqdslnp0OILPzw_jI-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HSvdqdslnp0OILPzw_jI-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Agent Assignment" vertex="1">
+          <mxGeometry height="60" width="120" x="-460" y="-2180" as="geometry" />
+        </mxCell>
+        <mxCell id="HSvdqdslnp0OILPzw_jI-13" edge="1" parent="1" source="HSvdqdslnp0OILPzw_jI-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="HSvdqdslnp0OILPzw_jI-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HSvdqdslnp0OILPzw_jI-17" edge="1" parent="1" source="HSvdqdslnp0OILPzw_jI-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fillColor=#e51400;strokeColor=#B20000;" target="HSvdqdslnp0OILPzw_jI-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HSvdqdslnp0OILPzw_jI-20" connectable="0" parent="HSvdqdslnp0OILPzw_jI-17" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Delay risk: awaiting customer" vertex="1">
+          <mxGeometry relative="1" x="-0.24" as="geometry">
+            <mxPoint x="-80" y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HSvdqdslnp0OILPzw_jI-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Agent Works Ticket" vertex="1">
+          <mxGeometry height="60" width="120" x="-330" y="-2180" as="geometry" />
+        </mxCell>
+        <mxCell id="HSvdqdslnp0OILPzw_jI-14" edge="1" parent="1" source="HSvdqdslnp0OILPzw_jI-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=1;entryDx=0;entryDy=0;" target="HSvdqdslnp0OILPzw_jI-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HSvdqdslnp0OILPzw_jI-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Resolution Provided" vertex="1">
+          <mxGeometry height="60" width="120" x="-200" y="-2180" as="geometry" />
+        </mxCell>
+        <mxCell id="HSvdqdslnp0OILPzw_jI-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Ticket Closed" vertex="1">
+          <mxGeometry height="60" width="120" x="-70" y="-2180" as="geometry" />
+        </mxCell>
+        <mxCell id="HSvdqdslnp0OILPzw_jI-18" edge="1" parent="1" source="HSvdqdslnp0OILPzw_jI-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="HSvdqdslnp0OILPzw_jI-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="HSvdqdslnp0OILPzw_jI-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Pending Customer Response" vertex="1">
+          <mxGeometry height="60" width="120" x="-330" y="-2100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
